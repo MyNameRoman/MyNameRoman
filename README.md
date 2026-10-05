@@ -8,11 +8,11 @@
 
 ## 🧑‍💻 About Me
 
-Hi, I'm Roman — a system administrator growing into DevOps, with hands-on experience in technical support, Linux servers, and personal infrastructure projects.
+Hi, I'm Roman. I work as a system administrator at **[ARTI](https://arti.ru)** and have been learning DevOps since **August 2024**. 🚀
 
-I focus on automation, containerization, monitoring, and reliable services. I enjoy understanding why things fail and turning repetitive tasks into scripts and repeatable procedures.
+At work, I support a pharmacy network: workstations, applications, servers, and network connectivity.
 
-Currently working at **[ARTI](https://arti.ru)**, supporting the infrastructure and applications of a federal pharmacy network. I've been learning DevOps since **August 2024**. 🚀
+Outside work, I run Linux servers, build VPN projects, and write scripts to cut down on manual work. I'm working on my Kubernetes and CI/CD skills.
 
 ## 🛠️ Tech Stack
 
@@ -28,71 +28,70 @@ Currently working at **[ARTI](https://arti.ru)**, supporting the infrastructure 
 | Enterprise infrastructure | Active Directory, RabbitMQ, Clonezilla |
 | Database diagnostics | PostgreSQL availability and connectivity troubleshooting |
 
-My experience ranges from deploying and maintaining my own VPS infrastructure to operating existing corporate systems. Kubernetes and TeamCity experience includes pod restarts, workload scaling, and participation in releases.
+With Kubernetes, I've handled pod restarts and workload scaling. With TeamCity, I've taken part in releases.
 
 <details>
 <summary>Experience, projects & learning</summary>
 
 ## 💼 Professional Experience
 
-### ARTI — System Administrator
-**October 2026–present · Pharmacy network support**
+### ARTI - System Administrator
+**October 2026-present · Pharmacy network support**
 
-- Support Windows workstations, business applications, and retail infrastructure as part of a 24/7 support team.
-- Investigate server, PostgreSQL, and network availability incidents using Zabbix and remote administration tools.
-- Diagnose connectivity, data exchange, and replication issues; escalate complex cases to database, network, and application specialists.
-- Handle incidents through ITSM and maintain communication with users and specialist teams.
+- Support pharmacy workstations, applications, and equipment on a 24/7 shift team.
+- Use Zabbix and remote access tools to check unavailable servers, PostgreSQL databases, and network devices.
+- Troubleshoot network connections, data exchange, and replication. Pass complex cases to the relevant specialists.
+- Track tickets in ITSM and keep users updated.
 
-### ARTI — L2 System Administrator
-**March–September 2026 · Rosseti contract**
+### ARTI - L2 System Administrator
+**March-September 2026 · Rosseti contract**
 
 - Supported Windows and ALT Linux workstations, corporate software, remote desktop access, and local networks.
-- Closed **1,311 support tickets** and prepared approximately **70 workstations** for use.
-- Automated recurring support tasks with Batch scripts and PowerShell.
+- Closed **1,311 support tickets** and set up around **70 workstations**.
+- Wrote Batch and PowerShell scripts for common support tasks.
 - Created a shared library of drivers, software installers, and technical documentation.
-- Prepared a standardized Windows image and introduced Clonezilla for workstation deployment.
-- Completed probation in **2 months instead of 3** and helped onboard a new colleague.
+- Created a Windows image with software and drivers, then used Clonezilla to deploy it.
+- Passed probation in **2 months instead of 3** and helped train a new colleague.
 
-### Caesar Satellite — L1 System Administrator / NOC Support
-**April–June 2025**
+### Caesar Satellite - L1 System Administrator / NOC Support
+**April-June 2025**
 
 - Monitored server, network, and microservice infrastructure with Zabbix.
-- Performed operational tasks in Kubernetes, RabbitMQ, TeamCity, and Active Directory.
+- Handled pod restarts and scaling in Kubernetes, RabbitMQ troubleshooting, releases in TeamCity, and Active Directory accounts.
 - Supported FortiClient VPN access, terminal services, and Avaya telephony.
-- Diagnosed infrastructure incidents, performed initial remediation, and escalated to service owners.
-- Maintained support tickets and knowledge-base documentation.
+- Investigated alerts, fixed issues within my access level, and escalated the rest.
+- Handled support tickets and wrote knowledge-base articles.
 
 ## 🚀 Infrastructure Projects
 
-### RaikoNet — Personal VPN Infrastructure
+### RaikoNet - Personal VPN Infrastructure
 
-- Built a distributed VPS infrastructure across multiple countries using Debian, Docker, Xray, 3x-ui, and Nginx.
-- Configured TCP/UDP traffic routing, geographic and IP-based routing rules, and multi-hop connections between nodes.
+- Set up VPN servers in several countries with Debian, Docker, Xray, 3x-ui, and Nginx.
+- Set up TCP/UDP routing, rules by region and IP, and multi-hop connections between servers.
 - Managed domains, DNS, TLS certificates, firewall rules, and Fail2Ban.
 - Automated service updates, backups, and routine maintenance.
-- Tuned server and network settings based on real workloads and developed client configurations for Windows, Linux, Android, and iOS.
+- Adjusted server and network settings under load and built client configs for Windows, Linux, Android, and iOS.
 
-### LatvianVPN — Co-founder, Non-commercial Project
-**September 2024–February 2025**
+### LatvianVPN - Co-founder, Non-commercial Project
+**September 2024-February 2025**
 
-- Deployed and maintained Ubuntu/Debian VPS infrastructure in Europe.
+- Set up and maintained Ubuntu/Debian VPS servers in Europe.
 - Configured Xray, monitoring, UFW, Fail2Ban, automated updates, and backups.
 - Supported **20+ active users** and **17+ TB of monthly traffic**.
 - Improved network latency and server resource usage.
-- Handed the working infrastructure over to my project partner.
+- Handed the project over to my partner in working order.
 
-### Automation & Monitoring Practice
+### Other Things I've Built
 
 - Ansible playbooks for Docker and Nginx deployment.
 - Prometheus and Grafana monitoring with Telegram alerts.
 - Bash scripts for log cleanup, disk checks, and scheduled maintenance.
-- Improvements to [hh-applicant-tool](https://github.com/MyNameRoman/hh-applicant-tool/tree/main/%2B%20features).
 
-## 🌱 Learning Focus
+## 🌱 What I'm Learning
 
-- Terraform and Infrastructure as Code.
-- Deeper Kubernetes administration and CI/CD pipeline development.
-- Open-source contributions and practical infrastructure automation.
+- Terraform for infrastructure configuration.
+- Kubernetes administration.
+- Building CI/CD pipelines.
 
 </details>
 
