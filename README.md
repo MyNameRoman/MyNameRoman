@@ -8,78 +8,91 @@
 
 ## 🧑‍💻 About Me
 
-I am focused on learning and growing in DevOps and system administration.  
-Learning DevOps since **August 20, 2024**. 🚀  
+Hi, I'm Roman — a system administrator growing into DevOps, with hands-on experience in technical support, Linux servers, and personal infrastructure projects.
 
-My goal is to automate processes, build reliable and efficient systems, and be a valuable team member.  
-Currently sharpening skills in monitoring, containerization, CI/CD, Linux administration, and security.  
-Working as a 2nd line sysadmin at **[GK Arti](https://arti.ru)**.
+I focus on automation, containerization, monitoring, and reliable services. I enjoy understanding why things fail and turning repetitive tasks into scripts and repeatable procedures.
+
+Currently working at **[ARTI](https://arti.ru)**, supporting the infrastructure and applications of a federal pharmacy network. I've been learning DevOps since **August 2024**. 🚀
+
+## 🛠️ Tech Stack
+
+| Area | Technologies & tools |
+| --- | --- |
+| Operating systems | Linux: Debian, Ubuntu, ALT Linux; Windows |
+| Scripting & version control | Bash, PowerShell, Batch, Git |
+| Containers | Docker, Docker Compose; Kubernetes operations |
+| Monitoring & alerting | Zabbix, Prometheus, Grafana, Alertmanager |
+| Automation & delivery | Ansible, TeamCity release workflows |
+| Web & networking | Nginx, TCP/IP, DNS, DHCP, TLS, SSH |
+| Infrastructure security | UFW, Fail2Ban, VPN: Xray, 3x-ui, FortiClient |
+| Enterprise infrastructure | Active Directory, RabbitMQ, Clonezilla |
+| Database diagnostics | PostgreSQL availability and connectivity troubleshooting |
+
+My experience ranges from deploying and maintaining my own VPS infrastructure to operating existing corporate systems. Kubernetes and TeamCity experience includes pod restarts, workload scaling, and participation in releases.
 
 <details>
-<summary>More about me</summary>
+<summary>Experience, projects & learning</summary>
 
-## 🛠️ Core Skills & Tech Stack
+## 💼 Professional Experience
 
-**Monitoring & Alerting:** Zabbix, Prometheus, Grafana, Alertmanager  
-**Containerization & CI/CD:** Kubernetes, Docker, Docker Compose, TeamCity, GitHub, Ansible  
-**System Administration:** Linux (Ubuntu, Debian), Bash, Active Directory, EMPO, VMware, Terminal Service Manager, JumpServer  
-**Networking & Security:** VPN (xRay VLESS, Reality, Flow, 3x-ui, XHTTP, Outline, FortiClient), TCP/IP, UFW, DNS, AdGuard Home, CloudFlare, fail2ban  
-**Message Brokers:** RabbitMQ  
-**Remote Access & Management:** AnyDesk, RDP, MobXterm, Termius  
-**Cloud Platforms:** Yandex Cloud  
-**Architecture & Integrations:** Microservices interaction (Docker/local), cron jobs, symbolic links
+### ARTI — System Administrator
+**October 2026–present · Pharmacy network support**
 
-## 🛠️ Responsibilities & Experience
+- Support Windows workstations, business applications, and retail infrastructure as part of a 24/7 support team.
+- Investigate server, PostgreSQL, and network availability incidents using Zabbix and remote administration tools.
+- Diagnose connectivity, data exchange, and replication issues; escalate complex cases to database, network, and application specialists.
+- Handle incidents through ITSM and maintain communication with users and specialist teams.
 
-- Monitoring services with Zabbix (diagnostics, escalation)  
-- Troubleshooting/scaling RabbitMQ, pod management  
-- Using EMPO for investigations and object analysis  
-- Administering Active Directory: access, locks, accounts  
-- Configuring VPNs & FortiClient, staff support via AnyDesk/RDP  
-- Kubernetes pod management: restarts & scaling  
-- Participating in releases via TeamCity  
-- Confluence collaboration and service owner coordination  
-- Terminal management: service restart, session handling  
-- Incident management & ticket handling  
+### ARTI — L2 System Administrator
+**March–September 2026 · Rosseti contract**
 
-## 🚀 Projects & Achievements
+- Supported Windows and ALT Linux workstations, corporate software, remote desktop access, and local networks.
+- Closed **1,311 support tickets** and prepared approximately **70 workstations** for use.
+- Automated recurring support tasks with Batch scripts and PowerShell.
+- Created a shared library of drivers, software installers, and technical documentation.
+- Prepared a standardized Windows image and introduced Clonezilla for workstation deployment.
+- Completed probation in **2 months instead of 3** and helped onboard a new colleague.
 
-**RaikoNet / Personal VPN:**  
-- Production-grade VPN on VPS (EU + US)  
-- Protocol evolution: VLESS+Reality → XHTTP+TLS → VLESS+Reality+XTLS  
-- Multi-region fully replicated setup  
-- Fake DNS, metadata-only sniffing, TLS 1.2–1.3, HTTP/2, ECH, ALPN  
-- Traffic separation (panel/subscriptions via Nginx)  
-- Security: UFW, Fail2Ban, automated backups & Telegram monitoring bot  
-- 10+ users, 10+ TB monthly, reduced device load, stable connections
+### Caesar Satellite — L1 System Administrator / NOC Support
+**April–June 2025**
 
-**LatvianVPN / Freelance (no longer active):**  
-- VPS deployment (EU), migration Ubuntu → Debian  
-- Migration from Outline → x-3ui + VLESS  
-- Auto-updates, backups, Telegram notifications  
-- 20+ active users, 17+ TB monthly traffic  
-- Reduced latency & improved throughput, fully automated server operations
+- Monitored server, network, and microservice infrastructure with Zabbix.
+- Performed operational tasks in Kubernetes, RabbitMQ, TeamCity, and Active Directory.
+- Supported FortiClient VPN access, terminal services, and Avaya telephony.
+- Diagnosed infrastructure incidents, performed initial remediation, and escalated to service owners.
+- Maintained support tickets and knowledge-base documentation.
 
-**Caesar Satellite / Corporate (no longer active):**  
-- Monitoring servers, network, microservices (Zabbix)  
-- Kubernetes, RabbitMQ, TeamCity, Active Directory  
-- VPN support (FortiClient), Avaya telephony  
-- Ticket handling, user support, documentation  
-- Incident diagnostics & escalation  
-- Independent and stable work from day 2, praised by senior engineers
+## 🚀 Infrastructure Projects
 
-**Automation & Monitoring:**  
-- Ansible playbooks for Docker & Nginx  
-- Prometheus + Grafana monitoring with Telegram alerts  
-- Bash scripts: log cleanup, disk checks, cron updates  
-- Security hardening: UFW, SSH keys, RKHunter, Fail2Ban, SSH port changes  
-- HH.ru automation enhancements ([repo](https://github.com/MyNameRoman/hh-applicant-tool/tree/main/%2B%20features))
+### RaikoNet — Personal VPN Infrastructure
 
-## 🌱 Future Plans
+- Built a distributed VPS infrastructure across multiple countries using Debian, Docker, Xray, 3x-ui, and Nginx.
+- Configured TCP/UDP traffic routing, geographic and IP-based routing rules, and multi-hop connections between nodes.
+- Managed domains, DNS, TLS certificates, firewall rules, and Fail2Ban.
+- Automated service updates, backups, and routine maintenance.
+- Tuned server and network settings based on real workloads and developed client configurations for Windows, Linux, Android, and iOS.
 
-- Master Terraform for IaC  
-- Deepen Kubernetes and CI/CD knowledge  
-- Contribute to open-source projects  
+### LatvianVPN — Co-founder, Non-commercial Project
+**September 2024–February 2025**
+
+- Deployed and maintained Ubuntu/Debian VPS infrastructure in Europe.
+- Configured Xray, monitoring, UFW, Fail2Ban, automated updates, and backups.
+- Supported **20+ active users** and **17+ TB of monthly traffic**.
+- Improved network latency and server resource usage.
+- Handed the working infrastructure over to my project partner.
+
+### Automation & Monitoring Practice
+
+- Ansible playbooks for Docker and Nginx deployment.
+- Prometheus and Grafana monitoring with Telegram alerts.
+- Bash scripts for log cleanup, disk checks, and scheduled maintenance.
+- Improvements to [hh-applicant-tool](https://github.com/MyNameRoman/hh-applicant-tool/tree/main/%2B%20features).
+
+## 🌱 Learning Focus
+
+- Terraform and Infrastructure as Code.
+- Deeper Kubernetes administration and CI/CD pipeline development.
+- Open-source contributions and practical infrastructure automation.
 
 </details>
 
