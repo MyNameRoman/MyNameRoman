@@ -8,90 +8,87 @@
 
 ## 🧑‍💻 About Me
 
-Hi, I'm Roman. I work as a system administrator at **[ARTI](https://arti.ru)** and have been learning DevOps since **August 2024**. 🚀
+Hi, I'm Roman, a Senior System Administrator at [ARTI](https://arti.ru). I moved from L2 support to a senior system administration role within seven months at the company.
 
-At work, I support a pharmacy network: workstations, applications, servers, and network connectivity.
+I currently support the distributed IT infrastructure of the 36.6, Gorzdrav, and Kalina Pharm pharmacy networks, focusing on server and database recovery, data replication, infrastructure troubleshooting, and internal automation.
 
-Outside work, I run Linux servers, build VPN projects, and write scripts to cut down on manual work. I'm working on my Kubernetes and CI/CD skills.
+I've been learning DevOps since August 2024. My Linux experience comes mainly from personal infrastructure projects. 🚀
 
 ## 🛠️ Tech Stack
 
-| Area | Technologies & tools |
+| Area | Technologies |
 | --- | --- |
-| Operating systems | Linux: Debian, Ubuntu, ALT Linux; Windows |
-| Scripting & version control | Bash, PowerShell, Batch, Git |
-| Containers | Docker, Docker Compose; Kubernetes operations |
-| Monitoring & alerting | Zabbix, Prometheus, Grafana, Alertmanager |
-| Automation & delivery | Ansible, TeamCity release workflows |
-| Web & networking | Nginx, TCP/IP, DNS, DHCP, TLS, SSH |
-| Infrastructure security | UFW, Fail2Ban, VPN: Xray, 3x-ui, FortiClient |
-| Enterprise infrastructure | Active Directory, RabbitMQ, Clonezilla |
-| Database diagnostics | PostgreSQL availability and connectivity troubleshooting |
+| Systems | Windows 10/11, Debian, Ubuntu, Fedora, ALT Linux |
+| Automation | PowerShell, Batch, Bash, Cron, systemd, Git |
+| Infrastructure | Docker, Docker Compose, Nginx |
+| Monitoring | Zabbix; Prometheus, Grafana (basic familiarity) |
+| Databases & messaging | PostgreSQL, pgAdmin, RabbitMQ |
+| Networking & security | MikroTik (diagnostics), UFW, Fail2Ban, Xray |
+| DevOps operations | Kubernetes, TeamCity |
 
-With Kubernetes, I've handled pod restarts and workload scaling. With TeamCity, I've taken part in releases.
+With Kubernetes, I’ve handled pod restarts and workload scaling. With TeamCity, I’ve taken part in releases.
+
+## ⚙️ Automation
+
+### Enterprise Automation
+
+| Tool | Purpose |
+| --- | --- |
+| ODJ Folder Manager | Automates recursive BLOB file sorting and Offline Domain Join directory preparation, preserving original files and existing data. |
+| Local Administrator Management | Automates local administrator provisioning, permission management, account checks, and execution logging. |
+| Windows Workstation Automation | PowerShell and Batch tools for software installation, workstation configuration, network resources, and recurring support tasks at Rosseti. |
+
+### Personal Automation
+
+Obsidian & GitHub Synchronization
+
+Automated synchronization of multiple Obsidian vaults with a private GitHub repository using Bash, SSH, and a systemd user timer. Implemented conditional commits, rebase, and execution locking with flock.
 
 <details>
 <summary>Experience, projects & learning</summary>
 
 ## 💼 Professional Experience
 
-### ARTI - System Administrator
-**October 2026-present · Pharmacy network support**
+### ARTI — Senior System Administrator
+September 2026 – Present · Pharmacy infrastructure
 
-- Support pharmacy workstations, applications, and equipment on a 24/7 shift team.
-- Use Zabbix and remote access tools to check unavailable servers, PostgreSQL databases, and network devices.
-- Troubleshoot network connections, data exchange, and replication. Pass complex cases to the relevant specialists.
-- Track tickets in ITSM and keep users updated.
+- Restore pharmacy operations after database or host failures: migrate or rebuild PostgreSQL databases, recover inventory data through 1C, and coordinate hardware replacement with field engineers.
+- Maintain PostgreSQL using pgAdmin (VACUUM, REINDEX) and approved SQL scripts; documented the maintenance procedure for the team.
+- Troubleshoot data replication using logs, configuration files, and database checks; restore replication services.
+- Support Windows 10/11-based pharmacy infrastructure, monitor availability with Zabbix, and diagnose connectivity issues with MikroTik and telecom teams.
+- Develop internal PowerShell and Batch tools and write technical runbooks.
+- Help colleagues troubleshoot and configure Cubic Vision digital signage.
 
-### ARTI - L2 System Administrator
-**March-September 2026 · Rosseti contract**
+As of December 2026: 922 tickets handled, including 372 classified as critical. Approximately 10 server/database recovery and migration operations and 10 technical guides in the first two months.
 
-- Supported Windows and ALT Linux workstations, corporate software, remote desktop access, and local networks.
-- Closed **1,311 support tickets** and set up around **70 workstations**.
-- Wrote Batch and PowerShell scripts for common support tasks.
-- Created a shared library of drivers, software installers, and technical documentation.
-- Created a Windows image with software and drivers, then used Clonezilla to deploy it.
-- Passed probation in **2 months instead of 3** and helped train a new colleague.
+### ARTI — L2 System Administrator
+March – September 2026 · Rosseti
 
-### Caesar Satellite - L1 System Administrator / NOC Support
-**April-June 2025**
+- Resolved 1,311 tickets and deployed approximately 70 workstations.
+- Standardized workstation deployment with Clonezilla and automated recurring support tasks.
+- Built a centralized software and driver library and helped onboard a new colleague.
 
-- Monitored server, network, and microservice infrastructure with Zabbix.
-- Handled pod restarts and scaling in Kubernetes, RabbitMQ troubleshooting, releases in TeamCity, and Active Directory accounts.
-- Supported FortiClient VPN access, terminal services, and Avaya telephony.
-- Investigated alerts, fixed issues within my access level, and escalated the rest.
-- Handled support tickets and wrote knowledge-base articles.
+### Caesar Satellite — L1 System Administrator / NOC Support Engineer
+April – June 2025
+
+- Infrastructure and microservice monitoring with Zabbix.
+- Kubernetes workload restarts and scaling, RabbitMQ troubleshooting, and TeamCity release operations.
 
 ## 🚀 Infrastructure Projects
 
-### RaikoNet - Personal VPN Infrastructure
+### RaikoNet — Personal VPN Infrastructure
+February 2025 – August 2026 · Discontinued
 
-- Set up VPN servers in several countries with Debian, Docker, Xray, 3x-ui, and Nginx.
-- Set up TCP/UDP routing, rules by region and IP, and multi-hop connections between servers.
-- Managed domains, DNS, TLS certificates, firewall rules, and Fail2Ban.
-- Automated service updates, backups, and routine maintenance.
-- Adjusted server and network settings under load and built client configs for Windows, Linux, Android, and iOS.
+Built and maintained a multi-country Debian VPS infrastructure using Docker, Xray, 3x-ui, and Nginx. Configured multi-hop routing, TLS, and traffic filtering.
 
-### LatvianVPN - Co-founder, Non-commercial Project
-**September 2024-February 2025**
+### LatvianVPN — Co-founder / Infrastructure Engineer
+September 2024 – February 2025
 
-- Set up and maintained Ubuntu/Debian VPS servers in Europe.
-- Configured Xray, monitoring, UFW, Fail2Ban, automated updates, and backups.
-- Supported **20+ active users** and **17+ TB of monthly traffic**.
-- Improved network latency and server resource usage.
-- Handed the project over to my partner in working order.
-
-### Other Things I've Built
-
-- Ansible playbooks for Docker and Nginx deployment.
-- Prometheus and Grafana monitoring with Telegram alerts.
-- Bash scripts for log cleanup, disk checks, and scheduled maintenance.
+Built and maintained Linux VPN infrastructure serving 20+ active users and handling over 17 TB of monthly traffic. Handed over the project to my partner.
 
 ## 🌱 What I'm Learning
 
-- Terraform for infrastructure configuration.
-- Kubernetes administration.
-- Building CI/CD pipelines.
+- Kubernetes administration and CI/CD are my next areas of focus.
 
 </details>
 
@@ -103,6 +100,7 @@ With Kubernetes, I've handled pod restarts and workload scaling. With TeamCity, 
   <span style="display: inline-block; margin: 0 6px;"><img src="https://icon.icepanel.io/Technology/png-shadow-512/Linux.png" height="96" /></span>
   <span style="display: inline-block; margin: 0 6px;"><img src="https://icon.icepanel.io/Technology/svg/Prometheus.svg" height="96" /></span>
   <span style="display: inline-block; margin: 0 6px;"><img src="https://images.icon-icons.com/2699/PNG/512/zabbix_logo_icon_167937.png" height="96" /></span>
-  <span style="display: inline-block; margin: 0 6px;"><img src="https://images.icon-icons.com/2699/PNG/512/rabbitmq_logo_icon_170810.png" height="96" /></span>
   <span style="display: inline-block; margin: 0 6px;"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/nginx-icon.png" height="96" /></span>
+  <span style="display: inline-block; margin: 0 6px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="96" /></span>
+  <span style="display: inline-block; margin: 0 6px;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" height="96" /></span>
 </div>
